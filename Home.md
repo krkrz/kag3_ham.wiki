@@ -30,5 +30,5 @@ KAG3が本来持つ高いカスタマイズ性をなるべく損なわず、か�
 
 吉里吉里Z/KAG3の各種ドキュメントと併せ、必要に応じて下記の情報も参照してください。
 
-* <a href="https://github.com/HirohikoFujikawa/kag3_ham/wiki/KAG3%E3%81%A8%E6%8C%99%E5%8B%95%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E9%83%A8%E5%88%86">KAG3と挙動が異なる部分</a>
-* <a href="https://github.com/HirohikoFujikawa/kag3_ham/wiki/%E5%90%84%E7%A8%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%A8%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95">各種設定ファイルと設定方法</a>
+* <a href="https://github.com/krkrz/kag3_ham/wiki/KAG3%E3%81%A8%E6%8C%99%E5%8B%95%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E9%83%A8%E5%88%86">KAG3と挙動が異なる部分</a>
+* <a href="https://github.com/krkrz/kag3_ham/wiki/%E5%90%84%E7%A8%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%A8%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95">各種設定ファイルと設定方法</a>
